@@ -152,39 +152,3 @@ $t4 = 27
 This example demonstrates comparison operations,
 conditional branches, and unconditional jumps.
 
-## 9. Testing
-
-The testing plan covers normal cases and edge cases.
-
-| Test | Description | Expected Result | Status |
-|------|-------------|-----------------|--------|
-| 01 | Load immediate | 10 | Pending |
-| 02 | Addition | 30 | Pending |
-| 03 | Subtraction | 10 | Pending |
-| 04 | Add immediate | 15 | Pending |
-| 05 | Set on less than | 1 | Pending |
-| 06 | Branch if equal | Correct branch | Pending |
-| 07 | Branch if not equal | Correct branch | Pending |
-| 08 | Unconditional jump | Correct jump | Pending |
-| 09 | Zero register protection | 0 | Pending |
-| 10 | Negative arithmetic | -5 | Pending |
-| 11 | Invalid instruction | Error message | Pending |
-| 12 | Invalid register | Error message | Pending |
-
-
-## 10. Limitations
-
-- Supports only a subset of MIPS instructions.
-- Does not support binary machine code decoding.
-- Does not support data memory instructions.
-- Does not support system calls.
-- Does not implement branch delay slots.
-- Uses instruction indices instead of byte addresses.
-- Does not simulate CPU pipelining.
-
-## 11. Acknowledgments
-
-- Computer Architecture course materials.
-- MIPS assembly language concepts.
-- OpenAI ChatGPT for development assistance,
-  code explanations, and documentation support.
