@@ -1,0 +1,8 @@
+Exit code: 1
+
+STDOUT:
+PC 0: li $t0 2
+PC 1: mul $t1 $t0 $t0
+
+STDERR:
+Error: Unsupported or malformed instruction: mul

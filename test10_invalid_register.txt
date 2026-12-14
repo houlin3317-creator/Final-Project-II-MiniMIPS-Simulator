@@ -1,0 +1,7 @@
+Exit code: 1
+
+STDOUT:
+PC 0: li $t10 5
+
+STDERR:
+Error: Invalid register: $t10
