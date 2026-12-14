@@ -176,21 +176,8 @@ and test status will be recorded in:
 
 [Detailed Test Results](tests/test_results.md)
 
-## 10. Project Structure
 
-```text
-MiniMIPS-Simulator/
-├── mini_mips.cpp
-├── README.md
-├── .gitignore
-├── examples/
-│   ├── sum.asm
-│   └── compare.asm
-└── tests/
-    └── test_results.md
-```
-
-## 11. Limitations
+## 10. Limitations
 
 - Supports only a subset of MIPS instructions.
 - Does not support binary machine code decoding.
@@ -200,23 +187,9 @@ MiniMIPS-Simulator/
 - Uses instruction indices instead of byte addresses.
 - Does not simulate CPU pipelining.
 
-## 12. Future Improvements
-
-- Add data memory.
-- Support lw and sw instructions.
-- Support more MIPS instructions.
-- Implement binary machine code decoding.
-- Add an interactive debugging interface.
-
-## 13. Acknowledgments
+## 11. Acknowledgments
 
 - Computer Architecture course materials.
 - MIPS assembly language concepts.
 - OpenAI ChatGPT for development assistance,
   code explanations, and documentation support.
-
-## 14. Author
-
-Houlin Yang
-
-Computer Architecture Final Project
