@@ -171,11 +171,6 @@ The testing plan covers normal cases and edge cases.
 | 11 | Invalid instruction | Error message | Pending |
 | 12 | Invalid register | Error message | Pending |
 
-Detailed inputs, expected results, actual results,
-and test status will be recorded in:
-
-[Detailed Test Results](tests/test_results.md)
-
 
 ## 10. Limitations
 
