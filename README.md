@@ -149,6 +149,3 @@ $t3 = 27
 $t4 = 27
 ```
 
-This example demonstrates comparison operations,
-conditional branches, and unconditional jumps.
-
